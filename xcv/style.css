@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* App Banner */
+.app-banner {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 30px 0;
+}
+
+.app-banner-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.app-banner .text h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.app-banner .text a {
+    color: #1a73e8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.phones img {
+    max-height: 260px;
+}
+
+.stores img {
+    height: 40px;
+    margin-left: 10px;
+}
+
+/* Footer */
+.footer {
+    background: #f2f4f5;
+    padding-top: 30px;
+}
+
+.footer-top {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+.footer-col h4 {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #333;
+    cursor: pointer;
+}
+
+.footer-col ul li:hover {
+    text-decoration: underline;
+}
+
+.social-icons i {
+    border: 1px solid #000;
+    border-radius: 50%;
+    padding: 8px;
+    margin-right: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Bottom */
+.footer-bottom {
+    background: #003a3f;
+    color: #fff;
+    margin-top: 30px;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.back-top {
+    background: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+}
